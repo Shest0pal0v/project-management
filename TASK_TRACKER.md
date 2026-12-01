@@ -94,3 +94,49 @@
 ## Последующие фазы
 
 Задачи фаз 2–5 будут добавляться в трекер по мере выполнения соответствующих этапов проекта.
+
+
+## Фаза 2 — Распределение работы
+
+Модель распределения зафиксирована по принятым значениям: **12 задач, 108 чел.-ч, 4 участника по 30 ч, оптимум 53 балла**.
+
+| Код | Организационная задача | Ответственный | Результат |
+|---|---|---|---|
+| [F2-01](https://github.com/Shest0pal0v/project-management/issues/16) | Декомпозиция работ фазы 3 | Михайлов | 12 задач T01–T12 |
+| [F2-02](https://github.com/Shest0pal0v/project-management/issues/17) | Оценка трудоёмкости | Валяльщиков | 108 чел.-ч |
+| [F2-03](https://github.com/Shest0pal0v/project-management/issues/18) | Оценка предпочтений | Мирошников | Матрица предпочтений 1–5 |
+| [F2-04](https://github.com/Shest0pal0v/project-management/issues/19) | Математическая модель | Шестопалов | Оптимум 53 балла |
+| [F2-05](https://github.com/Shest0pal0v/project-management/issues/20) | Документация фазы 2 | Мирошников | README, RACI, трекер, GitHub Issues |
+
+## Фаза 3 — Задачи T01–T12
+
+| Код | Задача | Исполнитель | План, чел.-ч |
+|---|---|---|---:|
+| [T01](https://github.com/Shest0pal0v/project-management/issues/21) | Уточнить границы системы и 13 Use Cases | Михайлов | 4 |
+| [T02](https://github.com/Shest0pal0v/project-management/issues/22) | Описание UC01–UC06 | Шестопалов | 10 |
+| [T03](https://github.com/Shest0pal0v/project-management/issues/23) | Описание UC07–UC13 | Михайлов | 12 |
+| [T04](https://github.com/Shest0pal0v/project-management/issues/24) | Движения COSMIC E/X/R/W | Шестопалов | 12 |
+| [T05](https://github.com/Shest0pal0v/project-management/issues/25) | Расчёт COSMIC | Мирошников | 8 |
+| [T06](https://github.com/Shest0pal0v/project-management/issues/26) | Акторы и сценарии UCP | Мирошников | 8 |
+| [T07](https://github.com/Shest0pal0v/project-management/issues/27) | Коэффициенты и оценка UCP | Мирошников | 10 |
+| [T08](https://github.com/Shest0pal0v/project-management/issues/28) | Четыре экспертные оценки UC | Все четверо, по 2 ч | 8 |
+| [T09](https://github.com/Shest0pal0v/project-management/issues/29) | Коллективная экспертная оценка | Валяльщиков | 8 |
+| [T10](https://github.com/Shest0pal0v/project-management/issues/30) | Сравнение методов | Михайлов | 8 |
+| [T11](https://github.com/Shest0pal0v/project-management/issues/31) | Оценка сроков, состава команды и MVP | Валяльщиков | 8 |
+| [T12](https://github.com/Shest0pal0v/project-management/issues/32) | Проверка итоговой книги и отчёта | Валяльщиков | 12 |
+| **ИТОГО** | **12 задач** | | **108** |
+
+| Участник | План, ч | Лимит, ч | Резерв, ч |
+|---|---:|---:|---:|
+| Шестопалов | 24 | 30 | 6 |
+| Михайлов | 26 | 30 | 4 |
+| Мирошников | 28 | 30 | 2 |
+| Валяльщиков | 30 | 30 | 0 |
+
+Журнал трудозатрат: [учёт времени фаз 2 и 3](docs/time-log-phases-2-3.csv).
+
+## Результаты фазы 3
+
+**13 UC, 51 CFP, 90,50 UCP**, экспертная оценка **1 252 чел.-ч**, общая рабочая оценка **1 361 чел.-ч**; для MVP **986 чел.-ч**.
+
+[Фаза 2](phases/phase-02-work-distribution/README.md) · [Фаза 3](phases/phase-03-project-estimation/README.md).
