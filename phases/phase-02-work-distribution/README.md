@@ -85,6 +85,10 @@ T08: четыре оценки по 2 часа; её не назначаем о�
 
 ## Материалы и связанные документы
 
+- [Расчёты распределения задач — Excel](artifacts/calculations-work-distribution.xlsx).
+- [Отчёт по фазе 2 — Word](artifacts/phase-02-report.docx).
+- [Отчёт по фазе 2 — PDF](artifacts/phase-02-report.pdf).
+
 - [Программа расчёта оптимального распределения (Python)](../../scripts/phase2_optimize.py).
 - [Матрица ответственности RACI](../../RACI.md).
 - [Трекер задач](../../TASK_TRACKER.md).
