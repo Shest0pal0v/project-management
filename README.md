@@ -21,8 +21,8 @@
 | Фаза | Название | Статус |
 |---|---|---|
 | 1 | [Выбор концепции](phases/phase-01-concept-selection/README.md) | Завершена |
-| 2 | [Распределение работы](phases/phase-02-work-distribution/README.md) | Материалы подготовлены |
-| 3 | [Оценка проекта](phases/phase-03-project-estimation/README.md) | Материалы подготовлены |
+| 2 | [Распределение работы](phases/phase-02-work-distribution/README.md) | Расчёты выполнены |
+| 3 | [Оценка проекта](phases/phase-03-project-estimation/README.md) | Расчёты выполнены |
 | 4 | Прогнозирование | Не начата |
 | 5 | Планирование | Не начата |
 
