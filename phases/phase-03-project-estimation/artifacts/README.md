@@ -9,6 +9,11 @@
 | Экспертное оценивание | 1 252 |
 | **Рабочая оценка** | **1 361** |
 
+- [Расчётная книга Excel](calculations-project-estimation.xlsx)
+- [Отчёт Word](phase-03-report.docx)
+- [Отчёт PDF](phase-03-report.pdf)
+
+
 - [Описание фазы 3 и результаты расчётов](../README.md)
 - [Декомпозиция работ фазы 3](../../phase-02-work-distribution/README.md)
 - [Матрица ответственности](../../../RACI.md)
