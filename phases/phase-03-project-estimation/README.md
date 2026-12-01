@@ -70,6 +70,10 @@
 
 ## Материалы и связанные документы
 
+- [Расчёты COSMIC, UCP и экспертных оценок — Excel](artifacts/calculations-project-estimation.xlsx).
+- [Отчёт по фазе 3 — Word](artifacts/phase-03-report.docx).
+- [Отчёт по фазе 3 — PDF](artifacts/phase-03-report.pdf).
+
 - [Декомпозиция работ и результаты распределения](../phase-02-work-distribution/README.md).
 - [Распределение ответственности RACI](../../RACI.md).
 - [Трекер задач](../../TASK_TRACKER.md).
