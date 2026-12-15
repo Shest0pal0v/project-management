@@ -1,0 +1,33 @@
+issue;title;status;comments;created_MSK;closed_MSK;planned_hours;issue_url
+1;F1-01 — Разбор задания и обсуждение плана;closed;0;2026-11-16 13:23:46;2026-11-16 13:51:47;2;https://github.com/Shest0pal0v/project-management/issues/1
+2;F1-02 — Формирование четырёх концепций;closed;0;2026-11-16 13:26:21;2026-11-16 13:51:49;2;https://github.com/Shest0pal0v/project-management/issues/2
+3;F1-03 — Формирование и описание критериев;closed;0;2026-11-16 13:27:22;2026-11-16 13:51:50;1,5;https://github.com/Shest0pal0v/project-management/issues/3
+4;F1-04 — Изучение TOPSIS и МАИ;closed;0;2026-11-16 13:28:00;2026-11-16 13:51:52;3;https://github.com/Shest0pal0v/project-management/issues/4
+5;F1-05 — Организация экспертных оценок TOPSIS;closed;0;2026-11-16 13:28:33;2026-11-16 13:51:53;2;https://github.com/Shest0pal0v/project-management/issues/5
+6;F1-06 — Агрегирование трёхточечных оценок;closed;0;2026-11-16 13:29:35;2026-11-16 13:51:54;1;https://github.com/Shest0pal0v/project-management/issues/6
+7;F1-07 — Расчёт коллективного TOPSIS;closed;0;2026-11-16 13:32:43;2026-11-16 13:51:56;3;https://github.com/Shest0pal0v/project-management/issues/7
+8;F1-08 — Организация попарных сравнений МАИ;closed;0;2026-11-16 13:35:48;2026-11-16 13:51:57;4;https://github.com/Shest0pal0v/project-management/issues/8
+9;F1-09 — Расчёт коллективного МАИ;closed;0;2026-11-16 13:37:26;2026-11-16 13:51:58;2,5;https://github.com/Shest0pal0v/project-management/issues/9
+10;F1-10 — Проверка формул и согласованности;closed;0;2026-11-16 13:38:19;2026-11-16 13:52:00;1,5;https://github.com/Shest0pal0v/project-management/issues/10
+11;F1-11 — Сопоставление методов и выбор концепции;closed;0;2026-11-16 13:39:11;2026-11-16 13:52:01;2;https://github.com/Shest0pal0v/project-management/issues/11
+12;F1-12 — Подготовка отчёта;closed;0;2026-11-16 13:40:32;2026-11-16 13:52:02;4;https://github.com/Shest0pal0v/project-management/issues/12
+13;F1-13 — Матрица RACI и учёт времени;closed;0;2026-11-16 13:41:29;2026-11-16 13:52:04;1,5;https://github.com/Shest0pal0v/project-management/issues/13
+14;F1-14 — GitHub-репозиторий и публикация материалов;closed;0;2026-11-16 13:42:03;2026-11-16 13:52:05;1,5;https://github.com/Shest0pal0v/project-management/issues/14
+15;F1-15 — Итоговая проверка и согласование;closed;0;2026-11-16 13:43:47;2026-11-16 13:52:07;2;https://github.com/Shest0pal0v/project-management/issues/15
+16;F2-01 — Декомпозиция работ фазы 3;open;0;2026-11-30 20:39:19;;;https://github.com/Shest0pal0v/project-management/issues/16
+17;F2-02 — Оценка трудоёмкости и доступного времени;open;0;2026-11-30 20:39:21;;;https://github.com/Shest0pal0v/project-management/issues/17
+18;F2-03 — Матрица предпочтений участников;open;0;2026-11-30 20:39:23;;;https://github.com/Shest0pal0v/project-management/issues/18
+19;F2-04 — Оптимизация распределения задач;open;0;2026-11-30 20:39:25;;;https://github.com/Shest0pal0v/project-management/issues/19
+20;F2-05 — Документы и публикация фазы 2;open;0;2026-11-30 20:39:28;;;https://github.com/Shest0pal0v/project-management/issues/20
+21;F3-T01 — Уточнить границы системы и 13 Use Cases;open;0;2026-11-30 20:39:40;;4;https://github.com/Shest0pal0v/project-management/issues/21
+22;F3-T02 — Подробно описать UC01–UC06;open;0;2026-11-30 20:39:42;;10;https://github.com/Shest0pal0v/project-management/issues/22
+23;F3-T03 — Подробно описать UC07–UC13;open;0;2026-11-30 20:39:44;;12;https://github.com/Shest0pal0v/project-management/issues/23
+24;F3-T04 — Определить движения данных COSMIC;open;0;2026-11-30 20:39:46;;12;https://github.com/Shest0pal0v/project-management/issues/24
+25;F3-T05 — Рассчитать размер и трудоёмкость COSMIC;open;0;2026-11-30 20:39:49;;8;https://github.com/Shest0pal0v/project-management/issues/25
+26;F3-T06 — Классифицировать акторов и Use Cases (UCP);open;0;2026-11-30 20:39:53;;8;https://github.com/Shest0pal0v/project-management/issues/26
+27;F3-T07 — Рассчитать коэффициенты и трудоёмкость UCP;open;0;2026-11-30 20:39:55;;10;https://github.com/Shest0pal0v/project-management/issues/27
+28;F3-T08 — Индивидуально оценить трудоёмкость Use Cases;open;0;2026-11-30 20:39:57;;8;https://github.com/Shest0pal0v/project-management/issues/28
+29;F3-T09 — Согласовать коллективные экспертные оценки;open;0;2026-11-30 20:39:59;;8;https://github.com/Shest0pal0v/project-management/issues/29
+30;F3-T10 — Сопоставить результаты трёх методов;open;0;2026-11-30 20:40:01;;8;https://github.com/Shest0pal0v/project-management/issues/30
+31;F3-T11 — Оценить сроки, команду и сокращение MVP;open;0;2026-11-30 20:40:05;;8;https://github.com/Shest0pal0v/project-management/issues/31
+32;F3-T12 — Оформить Excel, отчёт и проверить расчёты;open;0;2026-11-30 20:40:07;;12;https://github.com/Shest0pal0v/project-management/issues/32
